@@ -227,11 +227,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1797686541,
-        "narHash": "sha256-9k8zTgP9h5AYw09+yYNNoczsAQeiLUVIS0lYbOVb3QA=",
+        "lastModified": 1797686619,
+        "narHash": "sha256-rAxnecC7kqHIJITzfAsINkFAauBDWmulpLmLCXpQ6C4=",
         "owner": "calbrecht",
         "repo": "f4s-nodejs",
-        "rev": "1dd4faba64ecac462d2f55ed4768b11cdfe38192",
+        "rev": "8182e147160f178b22cf44b9842e6c31e732d9d2",
         "type": "github"
       },
       "original": {
